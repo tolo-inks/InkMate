@@ -1,0 +1,11 @@
+{
+  "id": "/InkMate/", "name": "InkMate · Ajedrez en 3D", "short_name": "InkMate", "lang": "es", "dir": "ltr",
+  "description": "Ajedrez en 3D con seis niveles, tableros, piezas temáticas y Academia. By ToloInks.",
+  "start_url": "./", "scope": "./", "display": "standalone", "orientation": "any",
+  "background_color": "#151f31", "theme_color": "#151f31", "categories": ["games", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png?v=2", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png?v=2", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

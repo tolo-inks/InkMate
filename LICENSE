@@ -1,0 +1,45 @@
+InkMate By ToloInks
+Copyright (c) 2026 ToloInks. Todos los derechos reservados.
+
+1. TITULARIDAD
+InkMate, incluidos su nombre, logotipo, personajes, íconos, diseño de tableros
+y piezas, animaciones, sonidos, textos, lecciones y código fuente (la "Obra"),
+pertenece a ToloInks. Todos los derechos no concedidos expresamente en este
+documento quedan reservados.
+
+2. USO PERMITIDO
+Se permite únicamente jugar InkMate, de forma personal y gratuita, desde los
+sitios o copias publicados por ToloInks.
+
+3. USOS PROHIBIDOS
+Sin autorización previa y por escrito de ToloInks no se permite:
+  a) copiar, redistribuir, volver a publicar o alojar la Obra o parte de ella;
+  b) modificarla, traducirla o crear obras derivadas;
+  c) venderla, arrendarla, sublicenciarla o usarla con fines comerciales;
+  d) usar el nombre InkMate, el nombre ToloInks, el logotipo o los personajes;
+  e) quitar o alterar los avisos de autoría y de derechos;
+  f) descompilar, desofuscar o reconstruir el código, salvo en lo que la ley
+     permita expresamente.
+
+4. CÓDIGO VISIBLE
+Que el código pueda verse en un repositorio público no concede ninguna licencia
+sobre él ni lo convierte en software libre o de código abierto. Quedan a salvo
+los derechos que las condiciones de la plataforma otorguen a sus usuarios.
+
+5. COMPONENTES DE TERCEROS
+Esta licencia no se aplica a los siguientes componentes, que pertenecen a sus
+autores y conservan su propia licencia:
+  - Three.js: licencia MIT (terceros/LICENCIA-three.txt). También está incluido dentro
+    de inkmate.js.
+  - Tipografía Nunito: SIL Open Font License 1.1 (terceros/LICENCIA-nunito.txt).
+
+6. SIN GARANTÍA
+La Obra se entrega "tal cual", sin garantías de ningún tipo. En la medida que
+permita la ley, ToloInks no responde por daños derivados de su uso.
+
+------------------------------------------------------------------------------
+English summary: Copyright (c) 2026 ToloInks. All rights reserved. This is not
+open source software. You may play InkMate for personal use only. Copying,
+redistributing, modifying or commercial use of any part of it requires prior
+written permission from ToloInks. Third-party components (Three.js, Nunito)
+remain under their own licenses.
